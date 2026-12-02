@@ -65,5 +65,3 @@ def test_agregar_y_quitar_del_carrito(driver):
     wait.until(EC.invisibility_of_element_located(
         (By.CLASS_NAME, "shopping_cart_badge")))
     assert len(driver.find_elements(By.CLASS_NAME, "shopping_cart_badge")) == 0
-  
----  "Estamos Probando" 
